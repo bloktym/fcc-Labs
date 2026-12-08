@@ -1,0 +1,45 @@
+body{
+    background-color: aquamarine;
+}
+
+.blog-post-card{
+    background-color: white;
+    border-radius: 25px;
+    text-align: center;
+    width: auto;
+
+}
+
+.post-content{
+    padding: 5px;
+}
+.post-img {
+    width: 100%;
+    display: block;
+    border-bottom: 5px solid tomato;
+}
+.post-title{
+    color: grey;
+    margin: 5px;
+}
+
+.post-excerpt{
+    color: grey;
+    margin: 5px;
+}
+
+.read-more{
+    color: tomato;
+    background-color: lime;
+    margin: 20px;
+    padding: 5px;
+    border-radius: 6px;
+    display: inline-block;
+    
+
+}
+
+.read-more:hover{
+    color: red;
+    background-color: black;
+}
